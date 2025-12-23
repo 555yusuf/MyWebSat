@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://fonts.gstatic.com; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; script-src 'self' 'unsafe-inline';">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Yusuf Ibrahim - Computer Engineering Student & Embedded Systems Enthusiast">
+    <title>Yusuf Ibrahim | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">`n`n
+    <!-- Devicon -->`n
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Aurora Animation -->
+    <div class="aurora-container">
+        <div class="aurora-blob blob-1"></div>
+        <div class="aurora-blob blob-2"></div>
+        <div class="aurora-blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="logo">Yusuf<span class="highlight">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-controls">
+            <button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+            <select id="lang-select" aria-label="Select Language">
+                <option value="en">EN</option>
+                <option value="tr">TR</option>
+                <option value="ar">AR</option>
+            </select>
+        </div>
+
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-img-container fade-in-up">
+                <img src="profile.jpg" alt="Yusuf Ibrahim" class="profile-img">
+            </div>
+            <h1 class="fade-in-up delay-1">Yusuf Ibrahim</h1>
+            <h2 class="typewriter"
+                data-text="Computer Engineering Student | Programming Tutor | Embedded Systems Enthusiast"></h2>
+            <p class="fade-in-up delay-3" data-i18n="hero.subtitle">"Building the bridge between Software and Hardware."
+            </p>
+            <div class="hero-buttons fade-in-up delay-3">
+                <a href="#contact" class="btn primary-btn" data-i18n="buttons.contact">Contact Me</a>
+                <a href="cv.pdf" download="Yusuf_Ibrahim_CV.pdf" class="btn secondary-btn"
+                    data-i18n="buttons.download">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Wrapper -->
+    <div class="container">
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title" data-i18n="nav.about">About Me</h2>
+            <div class="glass-card tilt-card">
+                <p data-i18n="about.text">I am a second-year Computer Engineering student at Zonguldak Bülent Ecevit
+                    University with a strong passion for software development and embedded systems. Alongside my
+                    studies, I work as a programming tutor, helping students master complex concepts in Algorithms,
+                    Engineering Mathematics, and Digital Electronics.</p>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <h2 class="section-title" data-i18n="nav.education">Education</h2>
+            <div class="glass-card tilt-card">
+                <div class="edu-header">
+                    <h3>B.Sc. in Computer Engineering</h3>
+                    <span class="date">2nd Year Student</span>
+                </div>
+                <h4>Zonguldak Bülent Ecevit University, Türkiye</h4>
+                <ul class="course-list">
+                    <li><i class="fas fa-check-circle"></i> Data Structures</li>
+                    <li><i class="fas fa-check-circle"></i> Algorithms</li>
+                    <li><i class="fas fa-check-circle"></i> Differential Equations</li>
+                    <li><i class="fas fa-check-circle"></i> Digital Logic Design</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="skills" class="section">
+            <h2 class="section-title" data-i18n="nav.skills">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- C Language (Image) -->
+                <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank"
+                    rel="noopener noreferrer" class="skill-card" data-skill="c">
+                    <img src="icons/c.png" alt="C" class="skill-img">
+                    <p>C</p>
+                </a>
+                <!-- C++ (Image) -->
+                <a href="https://en.wikipedia.org/wiki/C%2B%2B" target="_blank" rel="noopener noreferrer"
+                    class="skill-card" data-skill="cpp">
+                    <img src="icons/cplusplus.png" alt="C++" class="skill-img">
+                    <p>C++</p>
+                </a>
+                <!-- C# (Image) -->
+                <a href="https://en.wikipedia.org/wiki/C_Sharp_(programming_language)" target="_blank"
+                    rel="noopener noreferrer" class="skill-card" data-skill="csharp">
+                    <img src="icons/csharp.png" alt="C#" class="skill-img">
+                    <p>C#</p>
+                </a>
+                <!-- Python (Image) -->
+                <a href="https://tr.wikipedia.org/wiki/Python" target="_blank" rel="noopener noreferrer"
+                    class="skill-card" data-skill="python">
+                    <img src="icons/python.png" alt="Python" class="skill-img">
+                    <p>Python</p>
+                </a>
+                <!-- Algorithms (Icon) -->
+                <a href="https://en.wikipedia.org/wiki/Algorithm" target="_blank" rel="noopener noreferrer"
+                    class="skill-card" data-skill="algorithms">
+                    <i class="fas fa-project-diagram skill-icon"></i>
+                    <p>Algorithms</p>
+                </a>
+                <!-- Data Structures (Icon) -->
+                <a href="https://en.wikipedia.org/wiki/Data_structure" target="_blank" rel="noopener noreferrer"
+                    class="skill-card" data-skill="datastructures">
+                    <i class="fas fa-layer-group skill-icon"></i>
+                    <p>Data Structures</p>
+                </a>
+                <!-- OOP (Icon) -->
+                <a href="https://en.wikipedia.org/wiki/Object-oriented_programming" target="_blank"
+                    rel="noopener noreferrer" class="skill-card" data-skill="oop">
+                    <i class="fas fa-cubes skill-icon"></i>
+                    <p>OOP</p>
+                </a>
+                <!-- Embedded Systems (Icon) -->
+                <a href="https://en.wikipedia.org/wiki/Embedded_system" target="_blank" rel="noopener noreferrer"
+                    class="skill-card" data-skill="embedded">
+                    <i class="fas fa-microchip skill-icon"></i>
+                    <p>Embedded Systems</p>
+                </a>
+                <!-- Digital Electronics (Icon) -->
+                <a href="https://en.wikipedia.org/wiki/Digital_electronics" target="_blank" rel="noopener noreferrer"
+                    class="skill-card" data-skill="electronics">
+                    <i class="fas fa-bolt skill-icon"></i>
+                    <p>Digital Electronics</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <h2 class="section-title" data-i18n="nav.experience">Experience</h2>
+            <div class="timeline">
+                <div class="glass-card tilt-card timeline-item">
+                    <div class="timeline-content">
+                        <h3 data-i18n="experience.tutor.title">Programming Tutor</h3>
+                        <span class="role-badge" data-i18n="experience.tutor.date">Current</span>
+                        <p data-i18n="experience.tutor.desc">Teaching core engineering subjects (Algorithms, Math,
+                            Electronics). Simplifying complex logic
+                            for students.</p>
+                    </div>
+                </div>
+                <div class="glass-card tilt-card timeline-item">
+                    <div class="timeline-content">
+                        <h3 data-i18n="experience.accountant.title">Accountant at Beko</h3>
+                        <span class="role-badge" data-i18n="experience.accountant.date">1 Year</span>
+                        <p data-i18n="experience.accountant.desc">Managed financial records.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title" data-i18n="nav.projects">Featured Projects</h2>
+            <div class="glass-card tilt-card project-card featured-project">
+                <div class="project-image"
+                    style="display: flex; justify-content: center; align-items: center; margin-bottom: 1.5rem;">
+                    <i class="fas fa-robot"
+                        style="font-size: 5rem; color: var(--accent-blue); filter: drop-shadow(0 0 20px var(--accent-purple));"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-badge" data-i18n="projects.bionic.status">In Progress</div>
+                    <h3 data-i18n="projects.bionic.title">Bionic Hand (Smart Prosthetic Prototype)</h3>
+                    <h4 data-i18n="projects.bionic.role">Lead Developer / Hardware Designer</h4>
+                    <p data-i18n="projects.bionic.desc">Developing a smart bionic hand designed to mimic human gestures
+                        using embedded systems. This
+                        project bridges the gap between biological mechanics and digital control.</p>
+                    <div class="tech-stack">
+                        <span>Embedded Systems</span>
+                        <span>C++</span>
+                        <span>Hardware Design</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title" data-i18n="nav.contact">Contact Me</h2>
+            <div class="contact-container glass-card">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.getInTouch">Get In Touch</h3>
+                    <p data-i18n="contact.desc">Have a project in mind or just want to say hi? Feel free to reach out!
+                    </p>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>yusufmaras2005@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Zonguldak, Türkiye</span>
+                    </div>
+
+                    <div class="social-icons-large">
+                        <a href="https://www.linkedin.com/in/yusuf-ibrahim-52861a366/" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/555yusuf" target="_blank" rel="noopener noreferrer"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" action="https://formspree.io/f/xbdrzogl" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn" data-i18n="contact.send">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer glass">
+            <p>&copy; 2025 Yusuf Ibrahim. <span data-i18n="footer.text">Built with Code and coffee.</span></p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/yusuf-ibrahim-52861a366/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/555yusuf" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="#" id="contact-email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
